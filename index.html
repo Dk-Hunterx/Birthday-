@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b17">
+  <meta name="description" content="A little birthday surprise made with friendship and love.">
+  <title>A Birthday Surprise 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+  <main class="app-shell">
+    <div class="top-mark"><span class="mark-heart">♥</span><span>A LITTLE SURPRISE</span><span class="mark-heart">♥</span></div>
+
+    <section class="page active" id="page1" aria-label="Birthday date lock">
+      <div class="eyebrow">MADE JUST FOR YOU</div>
+      <h1 class="hero-title">A surprise<br><em>awaits you</em></h1>
+      <p class="muted intro-copy">Some special things are meant to be unlocked.<br>Enter the birthday to discover yours.</p>
+      <div class="date-lock glass-card">
+        <div class="lock-icon">✦</div>
+        <div class="stage-label" id="stageLabel">ENTER BIRTH YEAR</div>
+        <div class="date-display" aria-live="polite">
+          <div class="date-part current" id="yearDisplay"><span>YYYY</span><small>YEAR</small></div>
+          <b>/</b>
+          <div class="date-part" id="monthDisplay"><span>MM</span><small>MONTH</small></div>
+          <b>/</b>
+          <div class="date-part" id="dayDisplay"><span>DD</span><small>DAY</small></div>
+        </div>
+        <div class="digit-progress"><i id="progressBar"></i></div>
+        <p class="entry-hint" id="entryHint">Enter 4 digits for the year</p>
+        <div class="keypad" id="keypad">
+          <button class="key" data-digit="1">1</button><button class="key" data-digit="2">2</button><button class="key" data-digit="3">3</button>
+          <button class="key" data-digit="4">4</button><button class="key" data-digit="5">5</button><button class="key" data-digit="6">6</button>
+          <button class="key" data-digit="7">7</button><button class="key" data-digit="8">8</button><button class="key" data-digit="9">9</button>
+          <button class="key key-soft" data-action="clear">C</button><button class="key" data-digit="0">0</button><button class="key key-soft" data-action="back" aria-label="Backspace">⌫</button>
+        </div>
+        <p class="error-message" id="dateError" role="alert"></p>
+        <button class="primary-btn full-btn" id="unlockBtn" disabled>OK <span>✦</span></button>
+      </div>
+      <p class="tiny-note">A little date. A lot of memories.</p>
+    </section>
+
+    <section class="page" id="page2" aria-label="Birthday cake celebration">
+      <div class="eyebrow">THE MOMENT IS HERE</div>
+      <h2 class="section-title">Ready for a<br><em>little magic?</em></h2>
+      <p class="muted">Let's make a birthday wish together.</p>
+      <div class="countdown-stage" id="countdownStage" aria-live="polite">
+        <div class="balloon balloon-a"><span id="countNumber">3</span><i></i></div>
+        <div class="count-caption" id="countCaption">GET READY!</div>
+      </div>
+      <div class="cake-stage hidden" id="cakeStage">
+        <div class="cake-glow"></div>
+        <div class="candles" id="candles">
+          <div class="candle candle-left"><i class="flame"></i></div>
+          <div class="candle candle-mid"><i class="flame"></i></div>
+          <div class="candle candle-right"><i class="flame"></i></div>
+        </div>
+        <div class="cake">
+          <div class="cake-top"><span class="icing-drip"></span><span class="icing-drip"></span><span class="icing-drip"></span></div>
+          <div class="cake-layer layer-top"></div><div class="cake-layer layer-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="cake-sprinkles">✦　·　✧　·　✦</div>
+      </div>
+      <div class="cake-instruction hidden" id="cakeInstruction">
+        <h3>Make a wish! ✨</h3><p class="muted">Take a deep breath and blow out the candles.</p>
+        <button class="primary-btn" id="blowBtn">Blow the candles <span>♡</span></button>
+        <button class="text-btn" id="blowAltBtn">Tap here if you can't blow</button>
+      </div>
+      <div class="after-blow hidden" id="afterBlow">
+        <div class="wish-stars">✧ ✦ ✧</div><h3>Wish made! ❤️</h3><p class="muted">May this year bring you endless reasons to smile.</p>
+        <button class="primary-btn" id="toWishBtn">Continue <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="page" id="page3" aria-label="Birthday wishes">
+      <div class="confetti-heading">✦ ✧ ✦</div>
+      <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+      <h2 class="birthday-heading">HAPPY<br><span>BIRTHDAY</span><br>TO YOU! 🎂</h2>
+      <div class="birthday-ribbon">HAVE THE BEST DAY EVER</div>
+      <div class="wish-card glass-card">
+        <div class="wish-card-heart">♥</div>
+        <p>Janamdin ki bahut bahut badhai mere bhai! 🥳❤️</p>
+        <p>Yaar, class ki masti aur dosti ke ye pal hamesha yaad rehne chahiye. Hamesha aise hi haste rehna, masti karte rehna aur life mein naye-naye goals achieve karte rehna.</p>
+        <p>Bhagwan kare teri life khushiyon, success aur amazing memories se bhari rahe. Tere saare sapne poore hon aur har din ek nayi wajah mile smile karne ki.</p>
+        <p class="fun-line">Aur haan, party dena mat bhoolna! 😂🎂</p>
+        <strong>Once again, Happy Birthday mere dost! ❤️</strong>
+      </div>
+      <button class="primary-btn full-btn" id="toGiftBtn">Click here for your gift <span>🎁</span></button>
+      <p class="tiny-note">A small surprise from your class friend.</p>
+    </section>
+
+    <section class="page" id="page4" aria-label="Friendship photo collage">
+      <div class="eyebrow">A GIFT FULL OF MEMORIES</div>
+      <h2 class="section-title">Little moments,<br><em>big memories.</em></h2>
+      <p class="muted collage-intro">Kuch yaadein, jo hamesha special rahengi... ❤️</p>
+      <div class="upload-panel glass-card">
+        <label class="upload-label" for="photoInput"><span>＋</span> Add your 4–5 photos</label>
+        <input type="file" id="photoInput" accept="image/*" multiple>
+        <p class="upload-help">Choose up to 5 photos from your phone. They stay in this browser and are not uploaded anywhere.</p>
+      </div>
+      <div class="photo-collage" id="photoCollage">
+        <div class="photo-slot slot-1 placeholder"><span>✦</span><small>MEMORY 01</small></div>
+        <div class="photo-slot slot-2 placeholder"><span>♡</span><small>MEMORY 02</small></div>
+        <div class="photo-slot slot-3 placeholder"><span>✧</span><small>MEMORY 03</small></div>
+        <div class="photo-slot slot-4 placeholder"><span>♥</span><small>MEMORY 04</small></div>
+        <div class="photo-slot slot-5 placeholder"><span>✦</span><small>MEMORY 05</small></div>
+      </div>
+      <p class="collage-caption">Photos toh sirf 4–5 hain, lekin memories hazaaron hain! ❤️</p>
+      <button class="primary-btn full-btn" id="toFinalBtn">Last message for you <span>💌</span></button>
+    </section>
+
+    <section class="page" id="page5" aria-label="Final birthday message">
+      <div class="final-sparkle">✧　✦　✧</div>
+      <div class="eyebrow">ONE LAST THING...</div>
+      <h2 class="final-heading">Once Again,<br><em>Happy Birthday!</em></h2>
+      <div class="final-heart">♥</div>
+      <div class="final-card glass-card">
+        <p>Mere bhai, hamesha khush rehna, haste rehna aur apni life mein aage badhte rehna.</p>
+        <p>Dosti bani rahe, masti kabhi kam na ho aur zindagi mein khushiyon ki kabhi kami na aaye.</p>
+        <p>Aaj ka din tere liye utna hi special ho jitna tu apne doston ke liye hai.</p>
+        <p class="final-bold">Keep smiling, keep shining and keep rocking! 😎</p>
+        <h3>Happy Birthday Once Again,<br>Mere Dost! ❤️🥳</h3>
+        <span class="signature">— With lots of wishes and friendship</span>
+      </div>
+      <button class="primary-btn full-btn" id="replayBtn">Replay the surprise <span>↻</span></button>
+      <p class="tiny-note">Made with friendship, just for you. ♥</p>
+    </section>
+
+    <footer class="site-footer">MADE WITH <span>♥</span> & A LITTLE MAGIC</footer>
+  </main>
+
+  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Expanded memory photo">
+    <button class="modal-close" id="modalClose" aria-label="Close photo">×</button>
+    <img id="modalImage" alt="Expanded memory">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
